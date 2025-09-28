@@ -196,7 +196,7 @@ def settings():
     
 
     #----Info----#
-    info_label=tk.Label(tab3, text="Created by u/kingofstupidness (reddit)\nOr yousif518111 (github)\nContact me at yousif51811@gmail.com\n\nYou may use this program under the circumstance\nthat this page with credits on it stays in the\nprogram with all it's original aspects\n\nVersion: 0.1.0\n\n©Oslo Albert\n Creator of the Fireboy and Watergirl series")
+    info_label=tk.Label(tab3, text="Created by yousif518111 (github)\n\n\nYou may use this program under the circumstance\nthat this page with credits on it stays in the\nprogram with all it's original aspects\n\nVersion: 0.1.0\n\n©Oslo Albert\n Creator of the Fireboy and Watergirl series")
     info_label.pack()
 
     #----combo commands----#
@@ -483,3 +483,4 @@ while True:
     screen.blit(music_button_image, music_button_rect)
     clock.tick(framerate)
     pygame.display.flip()
+
